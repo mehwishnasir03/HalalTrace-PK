@@ -35,6 +35,10 @@ $clean = [
     'signature' => $r['signature'],
 ];
 
-$file = dirname(__DIR__, 2) . '/data/readings/batch-' . $clean['batchId'] . '.jsonl';
+$dir = dirname(__DIR__, 2) . '/data/readings';
+if (!is_dir($dir)) {
+    mkdir($dir, 0777, true); // create the folder on first use
+}
+$file = $dir . '/batch-' . $clean['batchId'] . '.jsonl';
 file_put_contents($file, json_encode($clean) . "\n", FILE_APPEND | LOCK_EX);
 echo json_encode(['saved' => true]);
