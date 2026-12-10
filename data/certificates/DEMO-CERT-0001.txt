@@ -1,0 +1,11 @@
+DEMO HALAL CERTIFICATE - FOR STUDENT PROJECT ONLY - NOT A REAL CERTIFICATE
+
+Certificate no : DEMO-CERT-0001
+Issued by      : Halal Certification Body (demo)
+Product        : Beef carcasses, Batch #1
+Slaughterhouse : Al-Noor Slaughterhouse, Karachi (fictional)
+Weight         : 120 kg
+Inspection     : Slaughter observed, method checked, records reviewed
+
+Only the keccak256 hash of this file is stored on the blockchain.
+If anyone changes even one letter of this file, the hash will no longer match.

@@ -1,0 +1,22 @@
+# Secrets - NEVER upload
+.env
+
+# Local run data (created when you run the demo)
+deployment.json
+data/readings/*.jsonl
+data/windows/*.jsonl
+data/gateway_state.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Zips made by tools/make_zip.py
+*.zip
+
+# Your own contract and account addresses (use config.example.json as the template)
+config.json
+
+# Presentation is kept outside the project
+*.pptx
