@@ -43,6 +43,8 @@ def is_genuine(reading: dict) -> bool:
 
 
 def process_once(w3, contract, gateway_key) -> None:
+    for folder in ("readings", "windows"):
+        (DATA / folder).mkdir(parents=True, exist_ok=True)  # create folders on first use
     state = load_state()
     for readings_file in sorted((DATA / "readings").glob("batch-*.jsonl")):
         batch_id = int(readings_file.stem.split("-")[1])
