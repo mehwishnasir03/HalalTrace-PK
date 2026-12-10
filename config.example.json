@@ -1,0 +1,15 @@
+{
+  "chainId": 11155111,
+  "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+  "explorer": "https://sepolia.etherscan.io",
+  "contract": "PASTE_CONTRACT_ADDRESS_FROM_REMIX",
+  "maxTempC": 4.0,
+  "parties": {
+    "PASTE_ACCOUNT_1_ADDRESS": "Regulator and Halal Certifier",
+    "PASTE_ACCOUNT_2_ADDRESS": "Al-Noor Meat Company, Karachi",
+    "PASTE_ACCOUNT_3_ADDRESS": "ColdLine Logistics",
+    "PASTE_ACCOUNT_4_ADDRESS": "Fresh Mart, Lahore",
+    "PASTE_GATEWAY_ADDRESS": "Sensor Gateway",
+    "PASTE_SENSOR_ADDRESS": "Truck Sensor TS-01"
+  }
+}
